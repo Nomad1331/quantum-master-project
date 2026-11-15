@@ -1,0 +1,8 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.taste-skill/
+team_doubt_bot/
+*.log
+.DS_Store

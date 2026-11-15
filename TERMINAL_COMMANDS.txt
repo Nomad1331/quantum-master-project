@@ -1,0 +1,21 @@
+# TERMINAL: Use Windows "Terminal" (or "PowerShell") from Start Search.
+# Copy and paste each command line-by-line and hit Enter.
+
+# 1. Install Node.js LTS (zero-click automated Windows install)
+winget install OpenJS.NodeJS.LTS -e --accept-package-agreements --accept-source-agreements
+
+# 2. Refresh environment PATH in this terminal session so 'node' and 'npm' work immediately
+$env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
+
+# 3. Check that Node and NPM are ready
+node -v
+npm -v
+
+# 4. Navigate into the web app directory (replace path with your actual USB/folder location if needed)
+cd quantum-workbench
+
+# 5. Install dependencies (only needed if node_modules wasn't copied over)
+npm install
+
+# 6. Start the development server
+npm run dev

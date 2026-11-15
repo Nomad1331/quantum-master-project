@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-950: #050608;
+  --color-obsidian-900: #08090c;
+  --color-obsidian-850: #0d0f14;
+  --color-obsidian-800: #12151d;
+  --color-obsidian-750: #171b26;
+  --color-obsidian-700: #1c202e;
+  
+  --color-qcyan-400: #22d3ee;
+  --color-qcyan-500: #00e5ff;
+  --color-qcyan-600: #0891b2;
+  
+  --color-qamber-400: #fbbf24;
+  --color-qamber-500: #ffb300;
+  --color-qamber-600: #d97706;
+  
+  --color-qcrimson-500: #ff1744;
+  --color-qcrimson-600: #e11d48;
+  
+  --color-qemerald-400: #34d399;
+  --color-qemerald-500: #00e676;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #08090c;
+    color: #f1f5f9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom scrollbar for hardware aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08090c;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c202e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00e5ff44;
+}
