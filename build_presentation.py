@@ -1,7 +1,7 @@
 """
-Interactive Presentation Generator for SIES GST EXTC Applied Physics
+Interactive Presentation Generator for Nomad Labs EXTC Applied Physics
 Project: Quantum Computing: Beyond the Silicon Frontier
-Author: Talha Shaikh (Lead Architect) & Team
+Author: Nomad1331 (Nomad Labs)
 Features:
 - Dark Mode Obsidian & Cyan aesthetic (#0B0E14 / #00F2FE / #FF4B72)
 - Interactive Master Hub (Slide 3) with 10 clickable cards
@@ -132,7 +132,7 @@ def build_deck():
     tf1.word_wrap = True
 
     p0 = tf1.paragraphs[0]
-    p0.text = "SIES GRADUATE SCHOOL OF TECHNOLOGY • EXTC DEPARTMENT • APPLIED PHYSICS"
+    p0.text = "Nomad Labs • EXTC DEPARTMENT • APPLIED PHYSICS"
     p0.font.name = "Arial"
     p0.font.size = Pt(12)
     p0.font.bold = True
@@ -155,7 +155,7 @@ def build_deck():
     p2.space_after = Pt(30)
 
     p3 = tf1.add_paragraph()
-    p3.text = "Lead Architect: Talha Shaikh • Batch A3 • SIES GST Autonomous Scheme R-2024"
+    p3.text = "Lead Architect: Nomad1331 • Batch A3 • Nomad Labs Autonomous Scheme R-2024"
     p3.font.name = "Arial"
     p3.font.size = Pt(13)
     p3.font.bold = True
@@ -261,7 +261,7 @@ def build_deck():
     # =========================================================================
     # SLIDE 3: MASTER QUANTUM HUB (The Interactive Deck)
     # =========================================================================
-    add_header(s3_hub, "Interactive System Hub • SIES GST EXTC", "Quantum Architecture Deck: Select Any Card to Launch")
+    add_header(s3_hub, "Interactive System Hub • Nomad Labs EXTC", "Quantum Architecture Deck: Select Any Card to Launch")
 
     # Add quick link to Slide 14 (Credits / Synopsis)
     btn_synopsis = s3_hub.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(10.6), Inches(0.45), Inches(1.9), Inches(0.48))
@@ -825,7 +825,7 @@ def build_deck():
     p.space_after = Pt(14)
 
     team_members = [
-        ("Talha Shaikh (Lead Architect):", "Algorithm design, Qiskit codebase development, IBM cloud API integration, dark-mode presentation engineering, and IEEE paper formatting."),
+        ("Nomad1331 (Lead Architect):", "Algorithm design, Qiskit codebase development, IBM cloud API integration, dark-mode presentation engineering, and IEEE paper formatting."),
         ("Teammate 1 (Theoretical Lead):", "Qubit vs Classical bit mechanics, Bloch Sphere representation, and computational complexity theory."),
         ("Teammate 2 (Cryogenic Hardware Lead):", "Dilution refrigerator thermodynamics, superconducting transmon loops, and T1/T2 decoherence limits."),
         ("Teammate 3 (Applications & Logistics Lead):", "VLSI Hardware Trojans, Mobile Stream Ciphers, IEEE black-book compilation, and presentation orchestration.")

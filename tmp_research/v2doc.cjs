@@ -1,23 +1,23 @@
 ﻿const fs=require('fs');
 let h=fs.readFileSync('BENCH127_HANDOFF.md','utf8');
 
-h=h.replace("| 01 | Answer space | Talha | **Run classical**, then **Run quantum** | two lattices of 2^N candidates; the amber laser makes N passes, each halving what is left; the cyan sheet resolves it in one. **Hover any cell to read its binary coordinate.** |",
-"| 01 | Answer space | Talha | **Run classical**, **Fast forward**, then **Run quantum** | the amber probe grinds one cube at a time from `0000 0000 0000`, destroying each wrong candidate; **Fast forward** finishes it in a second. The emerald sheet resolves the cyan volume in one pass. **Hover any cube for its binary address on the pointer.** |");
+h=h.replace("| 01 | Answer space | Nomad1331 | **Run classical**, then **Run quantum** | two lattices of 2^N candidates; the amber laser makes N passes, each halving what is left; the cyan sheet resolves it in one. **Hover any cell to read its binary coordinate.** |",
+"| 01 | Answer space | Nomad1331 | **Run classical**, **Fast forward**, then **Run quantum** | the amber probe grinds one cube at a time from `0000 0000 0000`, destroying each wrong candidate; **Fast forward** finishes it in a second. The emerald sheet resolves the cyan volume in one pass. **Hover any cube for its binary address on the pointer.** |");
 
-h=h.replace("| 02 | One qubit | Samiksha | **Toss the coin**, then **Catch it** | a brass coin tumbles end over end while the Bloch vector sits on the equator; catching forces a face, and the heads/tails split tallies live |",
-"| 02 | One qubit | Samiksha | **Toss the coin**, then **Catch it** | the coin tumbles mid-air indefinitely \\u2014 that is the superposition, and it does not stop on its own; catching forces a face and the heads/tails split tallies. `H` / `X` / `Z` still rotate the Bloch vector, and dragging the globe rotates it while dragging anywhere else orbits the camera. |");
+h=h.replace("| 02 | One qubit | Foundations Track | **Toss the coin**, then **Catch it** | a brass coin tumbles end over end while the Bloch vector sits on the equator; catching forces a face, and the heads/tails split tallies live |",
+"| 02 | One qubit | Foundations Track | **Toss the coin**, then **Catch it** | the coin tumbles mid-air indefinitely \\u2014 that is the superposition, and it does not stop on its own; catching forces a face and the heads/tails split tallies. `H` / `X` / `Z` still rotate the Bloch vector, and dragging the globe rotates it while dragging anywhere else orbits the camera. |");
 
-h=h.replace("| 05 | The cliff | Shrishti | **Simulator** / **Real noise**, then the tier segments | all 1,024 shot-dots land clean on the simulator; on real noise the misses peel off the plane and scatter |",
-"| 05 | The cliff | Shrishti | **Simulator** / **Real noise**, then the tier segments | all 1,024 shot-dots land clean on the simulator; on real noise the misses peel off and **each one trails a faint line back to where it should have landed**. The benchmark curve bottom-right tracks the tier. |");
+h=h.replace("| 05 | The cliff | Hardware Track | **Simulator** / **Real noise**, then the tier segments | all 1,024 shot-dots land clean on the simulator; on real noise the misses peel off the plane and scatter |",
+"| 05 | The cliff | Hardware Track | **Simulator** / **Real noise**, then the tier segments | all 1,024 shot-dots land clean on the simulator; on real noise the misses peel off and **each one trails a faint line back to where it should have landed**. The benchmark curve bottom-right tracks the tier. |");
 
-h=h.replace("| 06 | Trojan | Shalini | **Click any bus line** to plant, then both scans | one pin grinds through 256 patterns and returns **no verdict**; eight parallel beams read the whole bus and name the line |",
-"| 06 | Trojan | Shalini | **Click any bus line** to plant, then both scans | one pin walks the bus line by line and needs **256 patterns** to get there; eight parallel beams read all eight lines in **one cycle**. Both end with the same named line. |");
+h=h.replace("| 06 | Trojan | VLSI Security Track | **Click any bus line** to plant, then both scans | one pin grinds through 256 patterns and returns **no verdict**; eight parallel beams read the whole bus and name the line |",
+"| 06 | Trojan | VLSI Security Track | **Click any bus line** to plant, then both scans | one pin walks the bus line by line and needs **256 patterns** to get there; eight parallel beams read all eight lines in **one cycle**. Both end with the same named line. |");
 
 h=h.replace("Beat 06's classical scan is *supposed* to fail. That is the argument \u2014 exhaustive testing runs every input pattern and still cannot localise a trojan, which is why the parallel single-query read matters.",
 "Beat 06's argument is the *cost*, not the capability: both scans find the line, one spends 256 patterns and the other one cycle.");
 
-h=h.replace("| 07 | Stream cipher | Siddhi & Swarali | **Run clock**, then **Recover mask** | the ciphertext intercept sits on screen until the mask is recovered in one query, then the plaintext appears |",
-"| 07 | Stream cipher | Siddhi & Swarali | **Run clock**, then **Recover mask** | an intercepted GSM ciphertext sits on screen until the mask is recovered in one query, then it decrypts to `SIES GST SECURE CHANNEL` |");
+h=h.replace("| 07 | Stream cipher | Telecom Track & Cryptanalysis Track | **Run clock**, then **Recover mask** | the ciphertext intercept sits on screen until the mask is recovered in one query, then the plaintext appears |",
+"| 07 | Stream cipher | Telecom Track & Cryptanalysis Track | **Run clock**, then **Recover mask** | an intercepted GSM ciphertext sits on screen until the mask is recovered in one query, then it decrypts to `Nomad Labs SECURE CHANNEL` |");
 
 h += `
 

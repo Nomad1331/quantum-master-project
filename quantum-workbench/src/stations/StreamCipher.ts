@@ -198,7 +198,7 @@ export class StreamCipher implements Station {
           { k: 'ciphertext', v: '&*#@!^%892', wide: true },
           {
             k: this.solved ? 'plaintext' : 'plaintext',
-            v: this.solved ? 'SIES GST SECURE CHANNEL' : '░░░░░░░ ░░░░░░░░░░░░░ ░░░░░░░',
+            v: this.solved ? 'Nomad Labs SECURE CHANNEL' : '░░░░░░░ ░░░░░░░░░░░░░ ░░░░░░░',
             tone: this.solved ? 'hi' : 'dim',
             wide: true,
           },

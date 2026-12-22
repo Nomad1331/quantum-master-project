@@ -20,7 +20,7 @@ Written after the second round of work, in response to a review on a live screen
 
 **Beat 01 was rebuilt twice.** The first pass was a dense 16×16×16 grid of adjacent cubes, which reads as a solid slab at any projector distance — the reviewer was right that it looked like Minecraft dirt. Three parts air to one part cell, plus a laser plane sweeping each pass and dust where cells die, turned it into a lattice of 4,096 addressable cells. **Hover any cell and the readout prints its binary coordinate**; that is what makes the volume an address space rather than a decorative cube.
 
-**Beat 09 was deleted.** It restated the scorecard that the deck already shows. The demo now ends on Vanshika's tamper alarm, which is the stronger close.
+**Beat 09 was deleted.** It restated the scorecard that the deck already shows. The demo now ends on QKD Defense Track's tamper alarm, which is the stronger close.
 
 **Two bugs worth keeping in the record.** The trojan's "found" line could disagree with the planted line because \`clearScan\` reset the plant it had just made. And the QBER counter sampled frame boundaries, so at some frame rates it counted zero photons forever; it now derives the count from elapsed intercept time at a fixed photon rate, which is identical at any frame rate.
 

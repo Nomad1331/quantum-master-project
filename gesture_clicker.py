@@ -1,7 +1,7 @@
 """
 Tony Stark PPT Gesture Controller (MediaPipe Hands Tasks API + OpenCV)
-Department of EXTC, SIES GST — Applied Physics (FEC1021)
-Author: Talha Shaikh (Nomad1331)
+Department of EXTC, Nomad Labs — Applied Physics (Quantum Lab)
+Author: Nomad1331
 
 Controls (High-Sensitivity Flick & Spider-Man Horns Click Edition):
   1. RIGHT HAND (NAVIGATION):

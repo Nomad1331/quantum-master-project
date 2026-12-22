@@ -12,7 +12,7 @@ cards_data = [
         "title": "QUANTUM FOUNDATIONS",
         "kicker": "APPLIED PHYSICS · QUBIT DYNAMICS",
         "scope": "Classical Odometer vs. Quantum Roulette\nSuperconducting Transmons · CNOT Coupling",
-        "speakers": "Nomad · Samosa · Nigga · Subbu",
+        "speakers": "Nomad · Samosa · Team · Cryogenics Track",
         "slides": "SLIDES 02 - 06",
         "color": (0, 240, 255),      # Cyan
         "bg_dark": (8, 14, 28),
@@ -36,7 +36,7 @@ cards_data = [
         "title": "HARDWARE BENCHMARKING",
         "kicker": "APPLIED PHYSICS · DECOHERENCE LIMITS",
         "scope": "IBM Eagle 127Q vs. Ideal Simulator\nThe Decoherence Cliff · Scalability Limits",
-        "speakers": "Shrishti · Subbu · Nigga · Nomad · Sa",
+        "speakers": "Hardware Track · Cryogenics Track · Team · Nomad · Sa",
         "slides": "SLIDES 09 - 13",
         "color": (239, 68, 68),      # Crimson
         "bg_dark": (30, 10, 16),
@@ -48,7 +48,7 @@ cards_data = [
         "title": "TOPOLOGY & SWAP TAX",
         "kicker": "APPLIED PHYSICS · QPU COMPILATION",
         "scope": "5 Lines of Qiskit · Little-Endian Trap\nHeavy-Hex Routing & T1/T2 Clocks",
-        "speakers": "Nigga · Shrishti · Subbu",
+        "speakers": "Team · Hardware Track · Cryogenics Track",
         "slides": "SLIDES 14 - 19",
         "color": (245, 158, 11),     # Amber
         "bg_dark": (30, 20, 8),
@@ -60,7 +60,7 @@ cards_data = [
         "title": "INDUSTRIAL HORIZONS",
         "kicker": "APPLIED PHYSICS · HARDWARE DEFENSE",
         "scope": "Hardware Trojan Detection · Cryptanalysis\nTransition from Pure Math to Silicon",
-        "speakers": "Nigga · Nomad",
+        "speakers": "Team · Nomad",
         "slides": "SLIDES 20 - 21",
         "color": (16, 185, 129),     # Emerald
         "bg_dark": (8, 28, 20),

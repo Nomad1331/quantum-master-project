@@ -86,7 +86,7 @@ fs.writeFileSync('src/stations/chandelier.ts',c);
 
 // ---- stream cipher: the plaintext the brief asked for
 let s=fs.readFileSync('src/stations/StreamCipher.ts','utf8');
-s=s.replace("'COMMAND AUTHORIZATION GRANTED'","'SIES GST SECURE CHANNEL'");
+s=s.replace("'COMMAND AUTHORIZATION GRANTED'","'Nomad Labs SECURE CHANNEL'");
 s=s.replace("v: '#@!&*91%X?4$K'","v: '&*#@!^%892'");
 fs.writeFileSync('src/stations/StreamCipher.ts',s);
 console.log('ok');

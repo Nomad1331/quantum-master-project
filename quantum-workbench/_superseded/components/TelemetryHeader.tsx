@@ -100,7 +100,7 @@ export const TelemetryHeader: React.FC<TelemetryHeaderProps> = ({ activeTab, onT
             01
           </span>
           <span>EAGLE 127Q BENCHMARK & DECOHERENCE</span>
-          <span className="text-[10px] text-slate-500 hidden sm:inline">(Talha's Team)</span>
+          <span className="text-[10px] text-slate-500 hidden sm:inline">(Hardware & Benchmark Track)</span>
         </button>
 
         <button
@@ -115,7 +115,7 @@ export const TelemetryHeader: React.FC<TelemetryHeaderProps> = ({ activeTab, onT
             02
           </span>
           <span>HARDWARE SECURITY & CRYPTANALYSIS</span>
-          <span className="text-[10px] text-slate-500 hidden sm:inline">(Shruti's Team)</span>
+          <span className="text-[10px] text-slate-500 hidden sm:inline">(Security Co-Lead's Team)</span>
         </button>
       </div>
     </header>

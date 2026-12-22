@@ -219,10 +219,10 @@ p_r0.font.color.rgb = COLOR_CYAN
 
 roster_lines = [
     ("Nomad (Lead)", "The Hook, Oracle Kickback, Scorecard & Close"),
-    ("Subbu (Co-Lead)", "CNOT, Decoherence Limits, Heavy-Hex & T1/T2"),
-    ("Nigga (Implementation)", "Single-Qubit Gates, Line Chart, Qiskit & Trojans"),
+    ("Cryogenics Track (Co-Lead)", "CNOT, Decoherence Limits, Heavy-Hex & T1/T2"),
+    ("Team (Implementation)", "Single-Qubit Gates, Line Chart, Qiskit & Trojans"),
     ("Samosa (Foundations)", "Superposition Coin & 4-Step Shot Lifecycle"),
-    ("Shrishti (Hardware)", "Eagle 127Q Setup & Golden Chandelier Reality")
+    ("Hardware Track (Hardware)", "Eagle 127Q Setup & Golden Chandelier Reality")
 ]
 for name, role in roster_lines:
     p_item = tf_p.add_paragraph()
@@ -258,11 +258,11 @@ pull_slides = {
 }
 
 pull_details = {
-    1: ("MODULE 01 SPOTLIGHT", "Act I: Quantum Foundations", "Transmon Qubits, Superposition & CNOT Coupling\nLead Speakers: Nomad · Samosa · Nigga · Subbu", COLOR_CYAN),
+    1: ("MODULE 01 SPOTLIGHT", "Act I: Quantum Foundations", "Transmon Qubits, Superposition & CNOT Coupling\nLead Speakers: Nomad · Samosa · Team · Cryogenics Track", COLOR_CYAN),
     2: ("MODULE 02 SPOTLIGHT", "Act II: The Quantum Oracle", "Bernstein–Vazirani Formulation & Phase Kickback\nLead Speaker: Nomad (Solo Carry)", COLOR_PURPLE),
-    3: ("MODULE 03 SPOTLIGHT", "Act III: Hardware Benchmarking", "Physical Eagle 127Q vs Simulator & Decoherence Cliff\nLead Speakers: Shrishti · Subbu · Nigga · Nomad · Sa", COLOR_CRIMSON),
-    4: ("MODULE 04 SPOTLIGHT", "Act IV: Topology & SWAP Tax", "5 Lines of Qiskit, Heavy-Hex Routing & T1/T2 Noise\nLead Speakers: Nigga · Shrishti · Subbu", COLOR_AMBER),
-    5: ("MODULE 05 SPOTLIGHT", "Act V: Industrial Horizons", "Hardware Trojan Detection, Cryptanalysis & QEC\nLead Speakers: Nigga · Nomad", COLOR_EMERALD)
+    3: ("MODULE 03 SPOTLIGHT", "Act III: Hardware Benchmarking", "Physical Eagle 127Q vs Simulator & Decoherence Cliff\nLead Speakers: Hardware Track · Cryogenics Track · Team · Nomad · Sa", COLOR_CRIMSON),
+    4: ("MODULE 04 SPOTLIGHT", "Act IV: Topology & SWAP Tax", "5 Lines of Qiskit, Heavy-Hex Routing & T1/T2 Noise\nLead Speakers: Team · Hardware Track · Cryogenics Track", COLOR_AMBER),
+    5: ("MODULE 05 SPOTLIGHT", "Act V: Industrial Horizons", "Hardware Trojan Detection, Cryptanalysis & QEC\nLead Speakers: Team · Nomad", COLOR_EMERALD)
 }
 
 pulled_card_pics = {}

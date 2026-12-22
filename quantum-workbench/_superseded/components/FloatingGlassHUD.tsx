@@ -88,7 +88,7 @@ export const FloatingGlassHUD: React.FC<FloatingGlassHUDProps> = ({
               </span>
             </div>
             <p className="text-[11px] text-slate-400">
-              FEC1021 Applied Physics • Lead Architect: <span className="text-white font-medium">Talha</span>
+              Quantum Lab Applied Physics • Lead Architect: <span className="text-white font-medium">Nomad1331</span>
             </p>
           </div>
         </div>
@@ -293,18 +293,18 @@ export const FloatingGlassHUD: React.FC<FloatingGlassHUDProps> = ({
             </button>
           </div>
 
-          {/* Tab 1: Algorithmic Supremacy & Routing (Talha / Yadnesh / Samiksha) */}
+          {/* Tab 1: Algorithmic Supremacy & Routing (Nomad1331 / Benchmark Track / Foundations Track) */}
           {drawerTab === 'routing' && (
             <div className="space-y-4 text-xs font-mono">
               <div className="rounded-xl bg-slate-900/60 p-3 border border-slate-800 space-y-2">
-                <span className="text-[10px] text-cyan-400 font-semibold uppercase">The Keychain Analogy (Samiksha)</span>
+                <span className="text-[10px] text-cyan-400 font-semibold uppercase">The Keychain Analogy (Foundations Track)</span>
                 <p className="text-slate-300 leading-relaxed font-sans text-xs">
                   To find the 12-bit key on classical hardware, you must try up to <span className="text-amber-400 font-mono">2,048 keys</span> sequentially. Quantum Phase Kickback tests every combination simultaneously in <span className="text-cyan-400 font-mono">exactly 1 single query</span>.
                 </p>
               </div>
 
               <div className="rounded-xl bg-slate-900/60 p-3 border border-slate-800 space-y-2">
-                <span className="text-[10px] text-amber-400 font-semibold uppercase">Heavy-Hex SWAP Penalty (Yadnesh)</span>
+                <span className="text-[10px] text-amber-400 font-semibold uppercase">Heavy-Hex SWAP Penalty (Benchmark Track)</span>
                 <div className="grid grid-cols-2 gap-2 text-[11px] pt-1">
                   <div className="bg-slate-950 p-2 rounded-lg border border-slate-800">
                     <span className="text-slate-500 block">4-Bit Depth</span>
@@ -323,16 +323,16 @@ export const FloatingGlassHUD: React.FC<FloatingGlassHUDProps> = ({
               </div>
 
               <div className="rounded-xl bg-slate-900/40 p-2.5 border border-slate-800/60 text-[10px] text-slate-500 font-sans">
-                IEEE Paper Reference: Solo Architectural Research by Talha (<span className="font-mono text-slate-400">IEEE Trans. Quantum Eng.</span>).
+                IEEE Paper Reference: Solo Architectural Research by Nomad1331 (<span className="font-mono text-slate-400">IEEE Trans. Quantum Eng.</span>).
               </div>
             </div>
           )}
 
-          {/* Tab 2: Cryogenics & Microwave Hardware (Subramaniam / Shrishti) */}
+          {/* Tab 2: Cryogenics & Microwave Hardware (Cryogenics Track / Hardware Track) */}
           {drawerTab === 'cryo' && (
             <div className="space-y-4 text-xs font-mono">
               <div className="rounded-xl bg-slate-900/60 p-3 border border-slate-800 space-y-2">
-                <span className="text-[10px] text-amber-400 font-semibold uppercase">Cryostat Stages (Subramaniam)</span>
+                <span className="text-[10px] text-amber-400 font-semibold uppercase">Cryostat Stages (Cryogenics Track)</span>
                 <div className="space-y-1.5 text-[11px]">
                   <div className="flex justify-between py-0.5 border-b border-slate-800/60">
                     <span className="text-slate-400">Room Temp Flange</span>
@@ -358,7 +358,7 @@ export const FloatingGlassHUD: React.FC<FloatingGlassHUDProps> = ({
               </div>
 
               <div className="rounded-xl bg-slate-900/60 p-3 border border-slate-800 space-y-2">
-                <span className="text-[10px] text-emerald-400 font-semibold uppercase">Hardware Calibration (Shrishti)</span>
+                <span className="text-[10px] text-emerald-400 font-semibold uppercase">Hardware Calibration (Hardware Track)</span>
                 <div className="space-y-1 text-[11px]">
                   <div className="flex justify-between">
                     <span className="text-slate-400">T1 Relaxation:</span>
@@ -377,7 +377,7 @@ export const FloatingGlassHUD: React.FC<FloatingGlassHUDProps> = ({
             </div>
           )}
 
-          {/* Tab 3: Security & Interception (Shruti's Team) */}
+          {/* Tab 3: Security & Interception (Security Co-Lead's Team) */}
           {drawerTab === 'security' && (
             <div className="space-y-4 text-xs font-mono">
               <div className="rounded-xl bg-slate-900/60 p-3 border border-slate-800 space-y-2">

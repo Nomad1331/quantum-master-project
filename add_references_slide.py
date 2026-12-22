@@ -188,7 +188,7 @@ tf_f.word_wrap = True
 tf_f.margin_left = tf_f.margin_top = tf_f.margin_right = tf_f.margin_bottom = 0
 p_f = tf_f.paragraphs[0]
 p_f.alignment = PP_ALIGN.CENTER
-p_f.text = "SIES Graduate School of Technology  ·  Department of Electronics & Telecommunication Engineering  ·  Applied Physics (FEC1021)"
+p_f.text = "Nomad Labs  ·  Department of Electronics & Telecommunication Engineering  ·  Applied Physics (Quantum Lab)"
 p_f.font.name = FONT_BODY
 p_f.font.size = Pt(8.5)
 p_f.font.color.rgb = COLOR_FOOTER

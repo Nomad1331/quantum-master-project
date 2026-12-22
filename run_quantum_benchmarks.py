@@ -1,9 +1,9 @@
 """
 Scalable Bernstein-Vazirani Quantum Benchmarking Suite
 Department of Electronics & Telecommunication Engineering (EXTC)
-SIES Graduate School of Technology — Applied Physics FEC1021
+Nomad Labs — Applied Physics Quantum Lab
 
-Lead Architect: Talha Shaikh
+Lead Architect: Nomad1331
 Description:
     Scales the Bernstein-Vazirani Algorithm from 4 to 12 qubits,
     proving theoretical O(1) single-shot resolution on Qiskit's AerSimulator
@@ -66,7 +66,7 @@ def run_scalability_experiment():
     simulator = AerSimulator()
     print("=" * 75)
     print("      SCALABLE BERNSTEIN-VAZIRANI QUANTUM BENCHMARK SUITE")
-    print("      SIES GST EXTC - Applied Physics (FEC1021) Virtual Simulation")
+    print("      Nomad Labs EXTC - Applied Physics (Quantum Lab) Virtual Simulation")
     print("=" * 75)
     
     results = []

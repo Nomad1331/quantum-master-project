@@ -25,7 +25,7 @@ export function TopBar({
     <header className="topbar">
       <div className="brand">
         <b>BENCH 127</b>
-        <span>FEC1021 · Applied Physics</span>
+        <span>Quantum Lab · Applied Physics</span>
       </div>
       <div className="topbar-mid">
         <span className={beat ? 'dot' : 'dot off'} />
@@ -390,7 +390,7 @@ export function Hero({ onStart }: { onStart: () => void }) {
     >
       <p className="eyebrow">
         <i />
-        Physical benchmark · IBM Eagle 127Q · FEC1021
+        Physical benchmark · IBM Eagle 127Q · Quantum Lab
       </p>
       <h1>Quantum speedup meets real hardware</h1>
       <p className="sub">

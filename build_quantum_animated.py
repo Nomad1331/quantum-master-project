@@ -83,10 +83,10 @@ p_r0.font.color.rgb = COLOR_CYAN
 
 roster_lines = [
     ("Nomad (Lead)", "The Hook, Oracle Kickback, Scorecard & Close"),
-    ("Subbu (Co-Lead)", "CNOT, Decoherence Limits, Heavy-Hex & T1/T2"),
-    ("Nigga (Implementation)", "Single-Qubit Gates, Line Chart, Qiskit & Trojans"),
+    ("Cryogenics Track (Co-Lead)", "CNOT, Decoherence Limits, Heavy-Hex & T1/T2"),
+    ("Team (Implementation)", "Single-Qubit Gates, Line Chart, Qiskit & Trojans"),
     ("Samosa (Foundations)", "Superposition Coin & 4-Step Shot Lifecycle"),
-    ("Shrishti (Hardware)", "Eagle 127Q Setup & Golden Chandelier Reality")
+    ("Hardware Track (Hardware)", "Eagle 127Q Setup & Golden Chandelier Reality")
 ]
 
 for name, role in roster_lines:

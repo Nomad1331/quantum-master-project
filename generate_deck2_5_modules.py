@@ -139,7 +139,7 @@ def render_card(data, out_path):
     
     # Department tag bottom-right
     draw.rounded_rectangle([W - 350, 530, W - 60, 585], radius=8, fill=(255, 255, 255, 15), outline=BORDER_BRIGHT, width=1)
-    draw.text((W - 335, 547), "APPLIED PHYSICS · SIES GST", fill=TEXT_DIM, font=get_font(15, bold=True))
+    draw.text((W - 335, 547), "APPLIED PHYSICS · Nomad Labs", fill=TEXT_DIM, font=get_font(15, bold=True))
     
     im.save(out_path)
     print("Generated Team 2 Module Card:", out_path)

@@ -1,7 +1,7 @@
 """
 Brick 9: First 1-Qubit Quantum Circuit
-Department of EXTC, SIES GST — Applied Physics FEC1021
-Author: Talha Shaikh
+Department of EXTC, Nomad Labs — Applied Physics Quantum Lab
+Author: Nomad1331
 """
 
 import sys

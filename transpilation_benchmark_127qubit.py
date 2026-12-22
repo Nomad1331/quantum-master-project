@@ -1,9 +1,9 @@
 """
 Hardware Transpilation Benchmark on 127-Qubit IBM Eagle Architecture (ibm_brisbane)
 Department of Electronics & Telecommunication Engineering (EXTC)
-SIES Graduate School of Technology — Applied Physics (FEC1021)
+Nomad Labs — Applied Physics (Quantum Lab)
 
-Lead Architect: Talha Shaikh
+Lead Architect: Nomad1331
 Phase 4: Brick 13 — IBM Quantum Cloud & Real QPU Topology Analysis
 
 Description:

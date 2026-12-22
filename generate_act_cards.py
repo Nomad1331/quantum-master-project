@@ -10,7 +10,7 @@ cards_data = [
         "act": "MODULE 01",
         "title": "QUANTUM FOUNDATIONS",
         "scope": "Classical Odometer vs. Superposition\nTransmon Qubit Physics · CNOT Coupling",
-        "speakers": "Nomad · Samosa · Nigga · Subbu",
+        "speakers": "Nomad · Samosa · Team · Cryogenics Track",
         "slides": "SLIDES 02 - 06",
         "color": (0, 240, 255),      # Cyan
         "bg_dark": (10, 18, 36),
@@ -30,7 +30,7 @@ cards_data = [
         "act": "MODULE 03",
         "title": "HARDWARE BENCHMARKING",
         "scope": "IBM Eagle 127Q vs. Ideal Simulator\nThe Decoherence Cliff · Scalability Limits",
-        "speakers": "Shrishti · Subbu · Nigga · Nomad · Sa",
+        "speakers": "Hardware Track · Cryogenics Track · Team · Nomad · Sa",
         "slides": "SLIDES 09 - 13",
         "color": (239, 68, 68),      # Crimson / Red
         "bg_dark": (36, 12, 18),
@@ -40,7 +40,7 @@ cards_data = [
         "act": "MODULE 04",
         "title": "TOPOLOGY & SWAP TAX",
         "scope": "5 Lines of Qiskit · Little-Endian Trap\nHeavy-Hex Routing & T1/T2 Clocks",
-        "speakers": "Nigga · Shrishti · Subbu",
+        "speakers": "Team · Hardware Track · Cryogenics Track",
         "slides": "SLIDES 14 - 19",
         "color": (245, 158, 11),     # Amber / Gold
         "bg_dark": (36, 24, 10),
@@ -50,7 +50,7 @@ cards_data = [
         "act": "MODULE 05",
         "title": "INDUSTRIAL HORIZONS",
         "scope": "Hardware Trojan Detection · Cryptanalysis\nTransition from Pure Math to Silicon",
-        "speakers": "Nigga · Nomad",
+        "speakers": "Team · Nomad",
         "slides": "SLIDES 20 - 21",
         "color": (16, 185, 129),     # Emerald / Mint
         "bg_dark": (10, 32, 24),

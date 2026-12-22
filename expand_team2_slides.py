@@ -133,13 +133,13 @@ def add_two_column_cards(slide, col1_data, col2_data):
 print("Adding Act II Slides for Team 2...")
 
 # -------------------------------------------------------------
-# SLIDE 40: ACT II CO-LEAD OVERVIEW (Shruti)
+# SLIDE 40: ACT II CO-LEAD OVERVIEW (Security Co-Lead)
 # -------------------------------------------------------------
 s40 = create_styled_slide(
     prs,
     kicker="ACT II · POST-QUANTUM CYBERSECURITY & HARDWARE DEFENSE",
     title="The Security Equation: When Classical Codes Meet Quantum Interference",
-    lead="Team 2 Investigation · Led by Shruti with Shalini, Siddhi, Swarali, and Vanshika",
+    lead="Team 2 Investigation · Led by Security Co-Lead with VLSI Security Track, Telecom Track, Cryptanalysis Track, and QKD Defense Track",
     accent_color=COLOR_PURPLE
 )
 add_two_column_cards(
@@ -167,7 +167,7 @@ add_two_column_cards(
 )
 
 # -------------------------------------------------------------
-# SLIDE 41: THE SILICON SUPPLY CHAIN TRAP (Shruti)
+# SLIDE 41: THE SILICON SUPPLY CHAIN TRAP (Security Co-Lead)
 # -------------------------------------------------------------
 s41 = create_styled_slide(
     prs,
@@ -201,13 +201,13 @@ add_two_column_cards(
 )
 
 # -------------------------------------------------------------
-# SLIDE 42: SILICON HARDWARE TROJAN DETECTION (Shalini)
+# SLIDE 42: SILICON HARDWARE TROJAN DETECTION (VLSI Security Track)
 # -------------------------------------------------------------
 s42 = create_styled_slide(
     prs,
     kicker="VLSI SECURITY · HARDWARE TROJAN AUDITING",
     title="The Hidden Trapdoor in Microchip Data Buses",
-    lead="Presenter: Shalini · Catching stealth foundry backdoors before microchips deploy",
+    lead="Presenter: VLSI Security Track · Catching stealth foundry backdoors before microchips deploy",
     accent_color=COLOR_AMBER
 )
 add_two_column_cards(
@@ -235,13 +235,13 @@ add_two_column_cards(
 )
 
 # -------------------------------------------------------------
-# SLIDE 43: QUANTUM BIST: 1 QUERY VS 4.3 BILLION TESTS (Shalini)
+# SLIDE 43: QUANTUM BIST: 1 QUERY VS 4.3 BILLION TESTS (VLSI Security Track)
 # -------------------------------------------------------------
 s43 = create_styled_slide(
     prs,
     kicker="CIRCUIT TESTING · 1-QUERY BUS AUDIT",
     title="Classical Combinatorial Explosion vs. Quantum Sweep",
-    lead="Presenter: Shalini · Built-In Self-Test (BIST) accelerated by quantum parity checking",
+    lead="Presenter: VLSI Security Track · Built-In Self-Test (BIST) accelerated by quantum parity checking",
     accent_color=COLOR_EMERALD
 )
 add_two_column_cards(
@@ -264,19 +264,19 @@ add_two_column_cards(
             "Because the Trojan creates an unauthorized linear perturbation on the bus, it maps directly to an oracle function.",
             "Quantum BIST injects a superposition wave across all bus lines simultaneously.",
             "In exactly ONE single query cycle, the infected bus line reflects with an inverted phase: pinpointing the Trojan instantly!",
-            "⚡ Live Web Bench Action: Shalini runs the 8-beam parallel quantum scan on Beat 06."
+            "⚡ Live Web Bench Action: VLSI Security Track runs the 8-beam parallel quantum scan on Beat 06."
         ]
     }
 )
 
 # -------------------------------------------------------------
-# SLIDE 44: TELECOM RADIO CIPHERS & SCRAMBLERS (Siddhi)
+# SLIDE 44: TELECOM RADIO CIPHERS & SCRAMBLERS (Telecom Track)
 # -------------------------------------------------------------
 s44 = create_styled_slide(
     prs,
     kicker="TELECOMMUNICATIONS · MOBILE ENCRYPTION",
     title="The Digital Scrambler Wheel in Cellular Networks",
-    lead="Presenter: Siddhi · How mobile voice and radio communications encrypt data over the air",
+    lead="Presenter: Telecom Track · How mobile voice and radio communications encrypt data over the air",
     accent_color=COLOR_CYAN
 )
 add_two_column_cards(
@@ -304,13 +304,13 @@ add_two_column_cards(
 )
 
 # -------------------------------------------------------------
-# SLIDE 45: CRACKING TELECOM CIPHERS IN ONE SHOT (Swarali)
+# SLIDE 45: CRACKING TELECOM CIPHERS IN ONE SHOT (Cryptanalysis Track)
 # -------------------------------------------------------------
 s45 = create_styled_slide(
     prs,
     kicker="CRYPTANALYSIS · LINEAR RECURRENCE",
     title="Turning White Noise Back into Clear Voice",
-    lead="Presenter: Swarali · Breaking the LFSR scrambling generator using quantum interference",
+    lead="Presenter: Cryptanalysis Track · Breaking the LFSR scrambling generator using quantum interference",
     accent_color=COLOR_EMERALD
 )
 add_two_column_cards(
@@ -333,19 +333,19 @@ add_two_column_cards(
             "The scrambling wheel is governed by fixed hardware feedback taps — a linear function over binary Galois fields GF(2).",
             "A quantum algorithm queries the keystream generator in superposition and recovers ALL feedback taps in ONE single query!",
             "Once the generator is cracked, the entire radio transmission decrypts in real time.",
-            "⚡ Live Web Bench Action: Siddhi & Swarali live-decrypt the intercepted GSM transmission on Beat 07."
+            "⚡ Live Web Bench Action: Telecom Track & Cryptanalysis Track live-decrypt the intercepted GSM transmission on Beat 07."
         ]
     }
 )
 
 # -------------------------------------------------------------
-# SLIDE 46: THE FIBER-OPTIC WIRETAP THREAT (Vanshika)
+# SLIDE 46: THE FIBER-OPTIC WIRETAP THREAT (QKD Defense Track)
 # -------------------------------------------------------------
 s46 = create_styled_slide(
     prs,
     kicker="OPTICAL COMMUNICATIONS · PHYSICAL WIRETAPPING",
     title="Why Classical Internet Cables Can Be Secretly Tapped",
-    lead="Presenter: Vanshika · The fundamental physical vulnerability of classical glass fiber cables",
+    lead="Presenter: QKD Defense Track · The fundamental physical vulnerability of classical glass fiber cables",
     accent_color=COLOR_CRIMSON
 )
 add_two_column_cards(
@@ -373,13 +373,13 @@ add_two_column_cards(
 )
 
 # -------------------------------------------------------------
-# SLIDE 47: QUANTUM KEY DISTRIBUTION & TAMPER DETECTION (Vanshika)
+# SLIDE 47: QUANTUM KEY DISTRIBUTION & TAMPER DETECTION (QKD Defense Track)
 # -------------------------------------------------------------
 s47 = create_styled_slide(
     prs,
     kicker="PHYSICAL DEFENSE · NO-CLONING THEOREM",
     title="The Fragile Soap Bubble of Quantum Physics",
-    lead="Presenter: Vanshika · Building unhackable networks where spying physically collapses the signal",
+    lead="Presenter: QKD Defense Track · Building unhackable networks where spying physically collapses the signal",
     accent_color=COLOR_CYAN
 )
 add_two_column_cards(
@@ -402,19 +402,19 @@ add_two_column_cards(
             "When an eavesdropper ('Eve') clamps onto the fiber line, her measurement collapses the photon's quantum wave.",
             "Because she must guess the measurement basis, she introduces an unavoidable 25% Quantum Bit Error Rate (QBER).",
             "Alice and Bob instantly detect the error spike, sound the alarm, and drop the key before a single secret bit leaks!",
-            "⚡ Live Web Bench Action: Vanshika triggers the Eve clamp and 25% error spike on Beat 08."
+            "⚡ Live Web Bench Action: QKD Defense Track triggers the Eve clamp and 25% error spike on Beat 08."
         ]
     }
 )
 
 # -------------------------------------------------------------
-# SLIDE 48: DOMAINS & BOUNDARIES (Shruti)
+# SLIDE 48: DOMAINS & BOUNDARIES (Security Co-Lead)
 # -------------------------------------------------------------
 s48 = create_styled_slide(
     prs,
     kicker="SYNTHESIS · WHAT QUANTUM DOES & DOES NOT DO",
     title="The Exact Boundaries of Quantum Advantage",
-    lead="Presenter: Shruti · Demystifying real quantum capabilities vs. science-fiction myths",
+    lead="Presenter: Security Co-Lead · Demystifying real quantum capabilities vs. science-fiction myths",
     accent_color=COLOR_PURPLE
 )
 add_two_column_cards(

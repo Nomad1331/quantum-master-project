@@ -13,7 +13,7 @@ cards_data = [
         "title": "QUANTUM FOUNDATIONS",
         "kicker": "APPLIED PHYSICS · QUBIT DYNAMICS",
         "scope": "Classical Odometer vs. Quantum Superposition\nSuperconducting Transmons · CNOT Coupling",
-        "speakers": "Talha · Samiksha · Yadnesh · Subramaniam",
+        "speakers": "Nomad1331 · Foundations Track · Benchmark Track · Cryogenics Track",
         "slides": "SLIDES 10 - 12",
         "color": (0, 240, 255),      # Neon Cyan
         "bg_dark": (8, 14, 28),
@@ -26,7 +26,7 @@ cards_data = [
         "title": "THE QUANTUM ORACLE",
         "kicker": "APPLIED PHYSICS · ALGORITHMIC LOGIC",
         "scope": "Bernstein-Vazirani Problem Formulation\nPhase Kickback Interference · 5-Step Pipeline",
-        "speakers": "Talha Shaikh (Lead & Anchor)",
+        "speakers": "Nomad1331 (Lead & Anchor)",
         "slides": "SLIDES 13 - 14",
         "color": (168, 85, 247),    # Electric Purple
         "bg_dark": (18, 10, 32),
@@ -39,7 +39,7 @@ cards_data = [
         "title": "HARDWARE BENCHMARKING",
         "kicker": "APPLIED PHYSICS · DECOHERENCE LIMITS",
         "scope": "IBM Eagle 127Q vs. Ideal Qiskit Simulator\nThe Decoherence Cliff · Scalability Limits",
-        "speakers": "Shrishti · Subramaniam · Yadnesh · Talha · Samiksha",
+        "speakers": "Hardware Track · Cryogenics Track · Benchmark Track · Nomad1331 · Foundations Track",
         "slides": "SLIDES 15 - 19",
         "color": (239, 68, 68),      # Crimson Red
         "bg_dark": (30, 10, 16),
@@ -52,7 +52,7 @@ cards_data = [
         "title": "TOPOLOGY & SWAP TAX",
         "kicker": "APPLIED PHYSICS · QPU COMPILATION",
         "scope": "5 Lines of Qiskit Python · Little-Endian Trap\nHeavy-Hex Routing & T1/T2 Noise Clocks",
-        "speakers": "Yadnesh · Shrishti · Subramaniam",
+        "speakers": "Benchmark Track · Hardware Track · Cryogenics Track",
         "slides": "SLIDES 20 - 25",
         "color": (245, 158, 11),     # Amber Gold
         "bg_dark": (30, 20, 8),
@@ -65,7 +65,7 @@ cards_data = [
         "title": "INDUSTRIAL HORIZONS",
         "kicker": "APPLIED PHYSICS · HARDWARE DEFENSE",
         "scope": "Hardware Trojan Detection · Cryptanalysis Speedup\nTransition from Pure Math to Silicon & QEC",
-        "speakers": "Yadnesh · Talha",
+        "speakers": "Benchmark Track · Nomad1331",
         "slides": "SLIDES 26 - 27",
         "color": (16, 185, 129),     # Emerald Green
         "bg_dark": (8, 28, 20),

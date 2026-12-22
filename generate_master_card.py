@@ -24,7 +24,7 @@ except:
 # Header badge
 draw.rounded_rectangle([60, 55, 300, 105], radius=10, fill=(0, 240, 255, 40), outline=(0, 240, 255), width=2)
 draw.text((80, 68), "MASTER BLUEPRINT", fill=(0, 240, 255), font=font_badge)
-draw.text((330, 70), "APPLIED PHYSICS (FEC1021) · SIES GST", fill=(148, 163, 184), font=font_kicker)
+draw.text((330, 70), "APPLIED PHYSICS (Quantum Lab) · Nomad Labs", fill=(148, 163, 184), font=font_kicker)
 
 # Title
 draw.text((60, 155), "QUANTUM EXECUTION", fill=(255, 255, 255), font=font_title)

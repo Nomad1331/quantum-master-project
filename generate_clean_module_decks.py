@@ -147,7 +147,7 @@ def render_clean_card(data, out_path):
     
     # Department watermark tag bottom-right
     draw.rounded_rectangle([W - 350, 530, W - 60, 585], radius=8, fill=(255, 255, 255, 15), outline=BORDER_BRIGHT, width=1)
-    draw.text((W - 335, 547), "APPLIED PHYSICS · SIES GST", fill=TEXT_DIM, font=get_font(15, bold=True))
+    draw.text((W - 335, 547), "APPLIED PHYSICS · Nomad Labs", fill=TEXT_DIM, font=get_font(15, bold=True))
     
     im.save(out_path)
     print("Generated clean card:", out_path)
@@ -214,7 +214,7 @@ deck1_cards = [
 ]
 
 # ==============================================================================
-# DECK 2: SHRUTI'S TEAM 2 (2 SECTIONS)
+# DECK 2: Security Co-Lead'S TEAM 2 (2 SECTIONS)
 # ==============================================================================
 deck2_cards = [
     {
